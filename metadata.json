@@ -1,0 +1,5 @@
+{
+  "name": "Lemir Studio",
+  "description": "An application to animate static images by providing a descriptive prompt. Users can upload an image, describe the desired animation, select an aspect ratio, and generate a video.",
+  "requestFramePermissions": []
+}
